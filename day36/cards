@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        display: flex;
+        justify-content: center;
+        gap: 80px;
+        margin-top: 40px;
+      }
+
+      .light {
+        height: 400px;
+        width: 300px;
+        border: 3px solid black;
+        border-radius: 15px;
+      }
+      .inlight {
+        height: 200px;
+        width: 100px;
+        background-color: black;
+        margin: auto;
+        margin-top: 15px;
+        border-radius: 10px;
+      }
+      .red {
+        height: 50px;
+        width: 50px;
+        border: 1px solid white;
+        border-radius: 50%;
+        background-color: red;
+        margin-bottom: 10px;
+         margin-top: 20px; 
+         display: inline-block;
+        }
+      .yellow {
+        height: 50px;
+        width: 50px;
+        border: 1px solid white;
+        border-radius: 50%;
+        background-color: yellow;
+        margin-bottom: 10px;
+      }
+      .green {
+        height: 50px;
+        width: 50px;
+        border: 1px solid white;
+        border-radius: 50%;
+        background-color:green;
+        margin-bottom: 10px;
+      }
+      .Allu{
+        height: 335px;
+        width: 600px;
+        border: 2px solid black;
+        border-radius: 25px;
+        padding-bottom: 35px;
+      }
+    </style>
+  </head>
+  <body>
+    <center>
+      <h1>CSS Box Model Tasks</h1>
+      
+    </center>
+    <div class="container">
+      <div class="light">
+        <div class="inlight">
+          <center>
+            <div style="margin-top:20px ;">
+            <div class="red">stop</div>
+            <div class="yellow">get ready</div>
+            <div class="green">go</div>
+            </div>
+          </center>
+        </div>
+        <center>
+            <div style="background-color: black; height: 50px; width: 10px;"></div>
+      
+
+      <h3>FULLSTACK EXPERTS<br>ACADEMY</h3>
+        
+        </center>
+        </div>
+      <div class="Allu">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXcc9InJIscgXOMFuspl5GnZXS1PwoP1QV4OhZfX6b2A&s=10" style="background-size: contain; border-radius: 20px;"><br><br><br>
+        <center>
+            <h1>Pushpa 2: The Rule</h1><br>
+            <p>Rating:4.9/5⭐</p>
+
+        </center>
+      </div>
+    </div
+
+    
+</body>
+</html>
