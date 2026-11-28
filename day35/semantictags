@@ -1,0 +1,210 @@
+<!doctype html>
+<html>
+  <head>
+    <title>EventPro Tech Conference 2024</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+      }
+
+      .container {
+        width: 900px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border: 1px solid #ccc;
+      }
+
+      h1 {
+        text-align: center;
+        color: #2c4c7c;
+      }
+
+      .tagline {
+        text-align: center;
+        font-style: italic;
+        color: #555;
+      }
+
+      .row {
+        display: flex;
+        gap: 20px;
+      }
+
+      .left {
+        width: 60%;
+      }
+
+      .right {
+        width: 40%;
+      }
+
+      h3 {
+        color: #2c4c7c;
+        border-bottom: 1px solid #ccc;
+      }
+
+      .schedule {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .schedule th,
+      .schedule td {
+        border: 1px solid black;
+        padding: 8px;
+      }
+
+      .schedule th {
+        background: #2c4c7c;
+        color: white;
+      }
+
+      .announcement {
+        background: #ffeaa7;
+        padding: 10px;
+        border: 1px solid #d6b656;
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>EventPro Tech Conference 2024</h1>
+      <p class="tagline"><b>Innovate. Inspire. Connect.</b></p>
+
+      <div class="row">
+        <div class="left">
+          <h3>About the Event</h3>
+
+          <img
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600"
+            width="100%"
+            height="250"
+          />
+
+          <p>A leading tech conference for industry professionals.</p>
+
+          <p>
+            Join us for a day of cutting-edge talks and networking with
+            technology experts from around the globe.
+          </p>
+        </div>
+
+        <div class="right">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Schedule</a></li>
+            <li><a href="#">Speakers</a></li>
+            <li><a href="#">Venue Info</a></li>
+          </ul>
+
+          <div class="announcement">
+            <h4>Announcement</h4>
+            <p><b>Early Bird Registration ends soon!</b></p>
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div class="row">
+        <div class="left">
+          <h3>Keynote Speakers</h3>
+
+          <video width="100%" controls>
+            <source
+              src="https://www.w3schools.com/html/mov_bbb.mp4"
+              type="video/mp4"
+            />
+          </video>
+
+          <br /><br />
+
+          <video width="100%" controls>
+            <source
+              src="https://www.w3schools.com/html/movie.mp4"
+              type="video/mp4"
+            />
+          </video>
+
+          <h3>Event Schedule</h3>
+
+          <table class="schedule">
+            <tr>
+              <th>Time</th>
+              <th>Session</th>
+              <th>Speaker</th>
+            </tr>
+
+            <tr>
+              <td>10:00 AM</td>
+              <td>Opening Keynote</td>
+              <td>Dr. Alan White</td>
+            </tr>
+
+            <tr>
+              <td>11:15 AM</td>
+              <td>The Future of AI</td>
+              <td>Jane Smith</td>
+            </tr>
+
+            <tr>
+              <td>1:00 PM</td>
+              <td>Cybersecurity Trends</td>
+              <td>Mark Johnson</td>
+            </tr>
+
+            <tr>
+              <td>2:30 PM</td>
+              <td>Innovations Panel</td>
+              <td>Various Speakers</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="right">
+          <h3>Attendee Testimonials</h3>
+
+          <p>What our attendees are saying:</p>
+
+          <audio controls>
+            <source
+              src="https://www.w3schools.com/html/horse.mp3"
+              type="audio/mpeg"
+            />
+          </audio>
+
+          <h3>Conference Venue</h3>
+
+          <p>Grand Tech Hotel, San Francisco</p>
+
+          <iframe
+            width="100%"
+            height="250"
+            src="https://maps.google.com/maps?q=San%20Francisco&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          >
+          </iframe>
+        </div>
+      </div>
+      
+
+      <footer>
+        <p>
+          Contact:
+          <a href="mailto:info@eventproconference.com">
+            info@eventproconference.com
+          </a>
+        </p>
+
+        <p>Â© 2024 EventPro Conference. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
