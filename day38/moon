@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        .parent{
+            background-color: black;
+            height: 1000px;
+            width: 1000px;
+        }
+        .child{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 3px 3px 2px 2px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+         .child1{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 5px 5px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child2{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 7px 7px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child3{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 9px 9px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child4{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 12px 12px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child5{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 15px 15px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child6{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 18px 18px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child7{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 21px 21px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 20px;
+        }
+        .child8{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 24px 24px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .child9{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 24px 24px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+           margin-top: 50px;
+           margin-left: 50px;
+           
+        }
+        .child10{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow: 27px 27px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+           margin-top: 50px;
+           margin-left: 50px;
+           
+        }
+        .child11{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow:30px 30px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+           margin-top: 50px;
+           margin-left: 50px;
+        }
+        .child12{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow:35px 35px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+           margin-top: 50px;
+           margin-left: 50px;
+        }
+        .child13{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow:41px 41px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+           margin-top: 50px;
+           margin-left: 50px;
+        }
+        .child14{
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            color: white;
+            box-shadow:100px 100px 4px 4px ;
+            text-align: center;
+            line-height: 50px;
+            border-radius: 50%;
+            display: inline-block;
+           margin-top: 50px;
+           margin-left: 50px;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child"></div>
+        <div class="child1"></div>
+        <div class="child2"></div>
+        <div class="child3"></div>
+        <div class="child4"></div>
+        <div class="child5"></div>
+        <div class="child6"></div>
+        <div class="child7"></div>
+        <div class="child8"></div>
+        <div class="child9"></div>
+        <div class="child10"></div>
+        <div class="child11"></div>
+        <div class="child12"></div>
+        <div class="child13"></div>
+        <div class="child14"></div>
+    </div>
+
+    
+</body>
+</html>
